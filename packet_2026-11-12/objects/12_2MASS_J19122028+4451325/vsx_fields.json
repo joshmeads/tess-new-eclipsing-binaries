@@ -1,0 +1,97 @@
+{
+ "utc": "2026-11-12T08:32:37+00:00",
+ "label": "Gaia DR3 2103179243576545152",
+ "primary_name": "2MASS J19122028+4451325",
+ "primary_name_basis": "Gaia DR3 best-neighbour 2MASS designation (VSX prefers an astrometric-catalogue name)",
+ "other_names": [
+  "Gaia DR3 2103179243576545152"
+ ],
+ "position": {
+  "sexagesimal": "19 12 20.286 +44 51 32.58",
+  "ra_deg": 288.0845247,
+  "dec_deg": 44.8590493,
+  "constellation": "Lyr",
+  "proper_motion_applied": true,
+  "ref_epoch": 2016.0
+ },
+ "var_type": "EA",
+ "period_err": 4e-05,
+ "measured": {
+  "period": 7.10404,
+  "t0_bjd_tdb": 2459424.24234,
+  "hjd_utc": 2459424.2415575287,
+  "band": "zg",
+  "levels": {
+   "zg": {
+    "n": 1170,
+    "n_in": 15,
+    "n_out": 709,
+    "z": 51.83418757025165,
+    "max_mag": 15.5856533,
+    "min_mag": 15.7850838,
+    "scatter": 0.011889562440000343,
+    "in_scatter": 0.030694712579998815
+   },
+   "zr": {
+    "n": 1516,
+    "n_in": 13,
+    "n_out": 922,
+    "z": 25.524171689771467,
+    "max_mag": 15.10063315,
+    "min_mag": 15.2298117,
+    "scatter": 0.014559799170000463,
+    "in_scatter": 0.09668642465999794
+   },
+   "zi": {
+    "n": 238,
+    "n_in": 0,
+    "n_out": 150,
+    "z": NaN,
+    "max_mag": NaN,
+    "min_mag": NaN
+   }
+  },
+  "max_mag": 15.59,
+  "min_mag": 15.79,
+  "in_eclipse_half_width_phase": 0.006,
+  "duration": {
+   "ok": true,
+   "depth": 0.20609724913482932,
+   "t14_phase": 0.02340139958891111,
+   "t14_err": 0.00024292283928033256,
+   "ingress_fraction": 0.4933146936432384,
+   "half_depth_width_phase": 0.01185714531988442,
+   "n": 3733
+  },
+  "duration_percent": 2,
+  "secondary": {
+   "phase": 0.49166666666666664,
+   "depth": 0.11106729999999998,
+   "detected": true
+  },
+  "min1_check": {
+   "checked": true,
+   "half_cycle_deeper_sigma": -0.5913415583334052,
+   "n_half_cycle": 5
+  }
+ },
+ "discoverer": "Josh Meads",
+ "notes": [
+  "astrometry from Gaia DR3 2103179243576545152 (TAP response in raw/)",
+  "ZTF: 2924 of 2924 rows kept (catflags == 0, finite errors)",
+  "supplied bjd_tdb agrees with the tool's conversion to a median 0.00 s"
+ ],
+ "inputs": {
+  "ztf": "/home/me/Documents/Projects/@joshmeads/tools/survey/state/evidence/item_15275/forecast/ztf_exact_all.csv",
+  "tess": [
+   "/home/me/Documents/Projects/@joshmeads/tools/survey/state/packages/item_15275/tess_s0014.csv:14",
+   "/home/me/Documents/Projects/@joshmeads/tools/survey/state/packages/item_15275/tess_s0040.csv:40",
+   "/home/me/Documents/Projects/@joshmeads/tools/survey/state/packages/item_15275/tess_s0041.csv:41"
+  ],
+  "tess_mag": null
+ },
+ "plots": [
+  "vsx_phase_plot.png",
+  "vsx_lightcurve.png"
+ ]
+}

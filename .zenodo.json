@@ -1,0 +1,20 @@
+{
+ "title": "New eclipsing binaries from a TESS full-frame-image search: 42 objects",
+ "upload_type": "dataset",
+ "creators": [
+  {
+   "name": "Meads, Josh"
+  }
+ ],
+ "description": "<p>42 eclipsing and ellipsoidal binaries found in a systematic search of TESS full-frame-image light curves and confirmed with ZTF photometry. For each object: VSX-style field values (position, type, period, epoch, magnitude range, eclipse duration), remarks, references, a phase plot and a time-series plot, and the result of a catalogue search made on 2026-11-25, before Gaia DR4.</p><p>25 of the objects were committed by hash in the GitHub repository on 2026-11-12, before Gaia DR4 (2026-12-02); that packet is included unchanged so the commitment can be checked. The catalogue (catalogue/catalogue.csv) supersedes the packet: the packet's Min values for detached systems are too bright. This record was released on 2026-12-03, after Gaia DR4.</p>",
+ "access_right": "open",
+ "license": "cc-by-4.0",
+ "version": "1.0.0",
+ "keywords": [
+  "TESS",
+  "ZTF",
+  "eclipsing binaries",
+  "variable stars",
+  "VSX"
+ ]
+}

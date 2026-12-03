@@ -1,0 +1,89 @@
+{
+  "utc": "2026-11-10T05:22:43+00:00",
+  "label": "TIC 252698247",
+  "primary_name": "2MASS J23083303+4923119",
+  "primary_name_basis": "supplied",
+  "other_names": [
+    "TIC 252698247",
+    "Gaia DR3 1990894436088128768"
+  ],
+  "position": {
+    "sexagesimal": "23 08 33.032 +49 23 11.89",
+    "ra_deg": 347.137635,
+    "dec_deg": 49.3866348,
+    "constellation": "And",
+    "proper_motion_applied": true,
+    "ref_epoch": 2016.0
+  },
+  "var_type": "EA",
+  "period_err": 9.427381107361392e-06,
+  "measured": {
+    "period": 3.0392638484486847,
+    "t0_bjd_tdb": 2459870.390384063,
+    "hjd_utc": 2459870.3896150063,
+    "band": "zr",
+    "levels": {
+      "zg": {
+        "n": 1263,
+        "n_in": 20,
+        "n_out": 770,
+        "z": 12.41759751318342,
+        "max_mag": 15.135061749999998,
+        "min_mag": 15.18207885,
+        "scatter": 0.013510711409998937
+      },
+      "zr": {
+        "n": 2326,
+        "n_in": 40,
+        "n_out": 1367,
+        "z": 24.7841572300567,
+        "max_mag": 14.5328903,
+        "min_mag": 14.5848885,
+        "scatter": 0.01058739486000018
+      },
+      "zi": {
+        "n": 42,
+        "n_in": 2,
+        "n_out": 24,
+        "z": NaN,
+        "max_mag": NaN,
+        "min_mag": NaN
+      }
+    },
+    "max_mag": 14.53,
+    "min_mag": 14.58,
+    "in_eclipse_half_width_phase": 0.01235069693573274,
+    "duration": {
+      "ok": true,
+      "depth": 0.02298048787734777,
+      "t14_phase": 0.04432421910249814,
+      "t14_err": 0.0014153657281393331,
+      "ingress_fraction": 0.2135556619345725,
+      "half_depth_width_phase": 0.034858531152331125,
+      "n": 4494
+    },
+    "duration_percent": 4,
+    "secondary": {
+      "phase": 0.5083333333333333,
+      "depth": 0.0033300860237852614,
+      "detected": false
+    }
+  },
+  "discoverer": "Josh Meads",
+  "notes": [
+    "ZTF: 3631 of 3631 rows kept (catflags == 0, finite errors)",
+    "supplied bjd_tdb agrees with the tool's conversion to a median 0.00 s"
+  ],
+  "inputs": {
+    "ztf": "/home/me/Documents/Projects/@joshmeads/new-variable-star/census/evidence/confirmation/1990894436088128768/ztf/ztf_lightcurve.csv",
+    "tess": [
+      "/home/me/Documents/Projects/@joshmeads/new-variable-star/census/evidence/confirmation/1990894436088128768/tess_s16/submission_curve.csv:16",
+      "/home/me/Documents/Projects/@joshmeads/new-variable-star/census/evidence/confirmation/1990894436088128768/tess_s57/submission_curve.csv:57"
+    ],
+    "tess_mag": 14.0373
+  },
+  "plots": [
+    "vsx_phase_plot.png",
+    "vsx_lightcurve.png"
+  ]
+}

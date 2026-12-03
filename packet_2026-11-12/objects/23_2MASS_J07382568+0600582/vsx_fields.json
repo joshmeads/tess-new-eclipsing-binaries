@@ -1,0 +1,97 @@
+{
+ "utc": "2026-11-12T19:12:36+00:00",
+ "label": "Gaia DR3 3138833331952519680",
+ "primary_name": "2MASS J07382568+0600582",
+ "primary_name_basis": "Gaia DR3 best-neighbour 2MASS designation (VSX prefers an astrometric-catalogue name)",
+ "other_names": [
+  "Gaia DR3 3138833331952519680"
+ ],
+ "position": {
+  "sexagesimal": "07 38 25.688 +06 00 58.34",
+  "ra_deg": 114.6070322,
+  "dec_deg": 6.0162046,
+  "constellation": "CMi",
+  "proper_motion_applied": true,
+  "ref_epoch": 2016.0
+ },
+ "var_type": "EA",
+ "period_err": 2e-06,
+ "measured": {
+  "period": 2.289617,
+  "t0_bjd_tdb": 2458505.12046,
+  "hjd_utc": 2458505.1196193965,
+  "band": "zr",
+  "levels": {
+   "zg": {
+    "n": 344,
+    "n_in": 9,
+    "n_out": 217,
+    "z": 27.67747807169369,
+    "max_mag": 15.6072445,
+    "min_mag": 15.8121433,
+    "scatter": 0.01772062824000029,
+    "in_scatter": 0.045003581700002064
+   },
+   "zr": {
+    "n": 637,
+    "n_in": 20,
+    "n_out": 469,
+    "z": 50.43022261333433,
+    "max_mag": 15.1090221,
+    "min_mag": 15.286348799999999,
+    "scatter": 0.01254709554000205,
+    "in_scatter": 0.049314611849999905
+   },
+   "zi": {
+    "n": 77,
+    "n_in": 5,
+    "n_out": 41,
+    "z": 22.44027853326242,
+    "max_mag": 14.9544744,
+    "min_mag": 15.1460409,
+    "scatter": 0.015230749799999636,
+    "in_scatter": 0.01589376851999961
+   }
+  },
+  "max_mag": 15.11,
+  "min_mag": 15.29,
+  "in_eclipse_half_width_phase": 0.018741051869344327,
+  "duration": {
+   "ok": true,
+   "depth": 0.17692551205980933,
+   "t14_phase": 0.07320985524384767,
+   "t14_err": 0.001146182757178982,
+   "ingress_fraction": 0.4400916643091893,
+   "half_depth_width_phase": 0.04099080820574792,
+   "n": 398
+  },
+  "duration_percent": 7,
+  "secondary": {
+   "phase": 0.5083333333333333,
+   "depth": 0.14687093703889997,
+   "detected": true
+  },
+  "min1_check": {
+   "checked": true,
+   "half_cycle_deeper_sigma": 2.799248985706421,
+   "n_half_cycle": 18
+  }
+ },
+ "discoverer": "Josh Meads",
+ "notes": [
+  "astrometry from Gaia DR3 3138833331952519680 (TAP response in raw/)",
+  "ZTF: 1058 of 1058 rows kept (catflags == 0, finite errors)",
+  "supplied bjd_tdb agrees with the tool's conversion to a median 0.00 s"
+ ],
+ "inputs": {
+  "ztf": "/home/me/Documents/Projects/@joshmeads/tools/survey/state/evidence/item_322657/forecast/ztf_exact_all.csv",
+  "tess": [
+   "/home/me/Documents/Projects/@joshmeads/tools/survey/state/packages/item_322657/tess_s0007.csv:7"
+  ],
+  "tess_mag": null
+ },
+ "plots": [
+  "vsx_phase_plot.png",
+  "vsx_lightcurve.png"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+  "utc": "2026-11-10T03:18:53+00:00",
+  "label": "TIC 352948288",
+  "primary_name": "2MASS J20553106+6044328",
+  "primary_name_basis": "supplied",
+  "other_names": [
+    "TIC 352948288",
+    "Gaia DR3 2194070544084284032"
+  ],
+  "position": {
+    "sexagesimal": "20 55 31.065 +60 44 32.87",
+    "ra_deg": 313.8794373,
+    "dec_deg": 60.742464,
+    "constellation": "Cep",
+    "proper_motion_applied": true,
+    "ref_epoch": 2016.0
+  },
+  "var_type": "ELL",
+  "period_err": 3.9300738235249607e-07,
+  "measured": {
+    "period": 0.3416548248675682,
+    "t0_bjd_tdb": 2459839.323550956,
+    "hjd_utc": 2459839.3227667594,
+    "band": "zr",
+    "levels": {
+      "zg": {
+        "n": 581,
+        "n_in": 71,
+        "n_out": 359,
+        "z": 7.770578296564168,
+        "max_mag": 15.8949928,
+        "min_mag": 15.9279709,
+        "scatter": 0.0285329335199978
+      },
+      "zr": {
+        "n": 1345,
+        "n_in": 92,
+        "n_out": 826,
+        "z": 18.32556733168391,
+        "max_mag": 14.82334235,
+        "min_mag": 14.85500335,
+        "scatter": 0.013222271580001877
+      }
+    },
+    "max_mag": 14.82,
+    "min_mag": 14.86,
+    "in_eclipse_half_width_phase": 0.05,
+    "duration": {
+      "ok": true,
+      "depth": 0.02262059516534019,
+      "t14_phase": 0.3799999665472669,
+      "t14_err": 0.015530320429712797,
+      "ingress_fraction": 0.3952521771148392,
+      "half_depth_width_phase": 0.2298041524658936,
+      "n": 5190
+    },
+    "duration_percent": 38,
+    "secondary": {
+      "phase": 0.49166666666666664,
+      "depth": 0.018618565387862884,
+      "detected": true,
+      "tess_mag": 14.16
+    }
+  },
+  "discoverer": "Josh Meads",
+  "notes": [
+    "ZTF: 1926 of 1926 rows kept (catflags == 0, finite errors)",
+    "supplied bjd_tdb agrees with the tool's conversion to a median 0.00 s"
+  ],
+  "inputs": {
+    "ztf": "/home/me/Documents/Projects/@joshmeads/new-variable-star/census/evidence/confirmation/2194070544084284032/ztf/ztf_lightcurve.csv",
+    "tess": [
+      "/home/me/Documents/Projects/@joshmeads/new-variable-star/census/evidence/confirmation/2194070544084284032/tess_s15/submission_curve.csv:15",
+      "/home/me/Documents/Projects/@joshmeads/new-variable-star/census/evidence/confirmation/2194070544084284032/tess_s56/submission_curve.csv:56"
+    ],
+    "tess_mag": 14.1397
+  },
+  "plots": [
+    "vsx_phase_plot.png",
+    "vsx_lightcurve.png"
+  ],
+  "submission_overrides": {
+    "duration_percent": null,
+    "reason": "ELL smooth modulation; fitted trapezoid is descriptive only"
+  }
+}

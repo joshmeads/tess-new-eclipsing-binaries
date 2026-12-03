@@ -1,0 +1,102 @@
+{
+ "utc": "2026-11-10T12:20:03+00:00",
+ "label": "Gaia DR3 3139169816871390976",
+ "primary_name": "2MASS J07210456+0315143",
+ "primary_name_basis": "Gaia DR3 best-neighbour 2MASS designation (VSX prefers an astrometric-catalogue name)",
+ "other_names": [
+  "TIC 317701811",
+  "Gaia DR3 3139169816871390976"
+ ],
+ "position": {
+  "sexagesimal": "07 21 04.568 +03 15 14.30",
+  "ra_deg": 110.2690325,
+  "dec_deg": 3.2539727,
+  "constellation": "CMi",
+  "proper_motion_applied": true,
+  "ref_epoch": 2016.0
+ },
+ "var_type": "EA",
+ "period_err": 1.2e-06,
+ "measured": {
+  "period": 0.6764866224336845,
+  "t0_bjd_tdb": 2458503.7159790867,
+  "hjd_utc": 2458503.7151384056,
+  "band": "zr",
+  "levels": {
+   "zg": {
+    "n": 361,
+    "n_in": 32,
+    "n_out": 230,
+    "z": 8.991777451324817,
+    "max_mag": 15.10376075,
+    "min_mag": 15.15598635,
+    "scatter": 0.026215481460000047
+   },
+   "zr": {
+    "n": 687,
+    "n_in": 78,
+    "n_out": 398,
+    "z": 21.44291774697559,
+    "max_mag": 14.399794100000001,
+    "min_mag": 14.4438858,
+    "scatter": 0.014489894580001293
+   }
+  },
+  "max_mag": 14.4,
+  "min_mag": 14.44,
+  "in_eclipse_half_width_phase": 0.036676660720076054,
+  "duration": {
+   "ok": true,
+   "depth": 0.045716693477028336,
+   "t14_phase": 0.14161209754843695,
+   "t14_err": 0.0028214367585323364,
+   "ingress_fraction": 0.410061615143354,
+   "half_depth_width_phase": 0.08354241210388669,
+   "n": 419
+  },
+  "duration_percent": 14,
+  "secondary": {
+   "phase": 0.49166666666666664,
+   "depth": 0.019220151880495084,
+   "detected": true
+  }
+ },
+ "discoverer": "Josh Meads",
+ "notes": [
+  "astrometry from Gaia DR3 3139169816871390976 (TAP response in raw/)",
+  "ZTF: 1048 of 1048 rows kept (catflags == 0, finite errors)",
+  "supplied bjd_tdb agrees with the tool's conversion to a median 0.00 s"
+ ],
+ "inputs": {
+  "ztf": "/home/me/Documents/Projects/@joshmeads/tools/survey/state/evidence/item_2342/forecast/ztf_exact_all.csv",
+  "tess": [
+   "/home/me/Documents/Projects/@joshmeads/tools/survey/state/packages/item_2342/tess_s0007.csv:7"
+  ],
+  "tess_mag": null
+ },
+ "plots": [
+  "vsx_phase_plot.png",
+  "vsx_lightcurve.png"
+ ],
+ "amendments": [
+  {
+   "at_utc": "2026-11-10T22:47:28+00:00",
+   "basis": "the independent blind verification new-variable-star/verify_round3/REPORT.md (Opus, round 3, 2026-11-10): SURVIVES WITH CAVEATS, novelty CLEAN",
+   "before": {
+    "other_names": [
+     "Gaia DR3 3139169816871390976"
+    ],
+    "period_err": null
+   },
+   "corrections": [
+    "Min magnitude: 14.45 r. The core of the eclipse (within 0.02 of phase, 44 points) has median 14.449, and the fitted minimum is 14.45; the table's 14.44 is the median over a wider window.",
+    "Period error: 0.0000012 d (the joint TESS and ZTF timing fit, scaled for the timing scatter). An earlier figure of 2.6e-7 d was about five times too small, given the eclipse-timing variations."
+   ],
+   "remarks": [
+    "Secondary minimum at phase 0.50, about 0.01 mag deep in ZTF r.",
+    "The G 15.47 star 7.4 arcsec away (2MASS J07210407+0315156) is blended with the target in TESS, so TESS depths are diluted; its own ZTF light curve is flat. The ZTF magnitudes here are of the resolved target.",
+    "Eclipse-timing variations of up to about 20 minutes either way around the linear ephemeris (sector 33 and three ZTF seasons); cause not established."
+   ]
+  }
+ ]
+}

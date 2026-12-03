@@ -1,0 +1,97 @@
+{
+ "utc": "2026-11-12T16:49:26+00:00",
+ "label": "Gaia DR3 2236806735696193152",
+ "primary_name": "2MASS J20215847+6040535",
+ "primary_name_basis": "Gaia DR3 best-neighbour 2MASS designation (VSX prefers an astrometric-catalogue name)",
+ "other_names": [
+  "Gaia DR3 2236806735696193152"
+ ],
+ "position": {
+  "sexagesimal": "20 21 58.407 +60 40 53.42",
+  "ra_deg": 305.4933629,
+  "dec_deg": 60.6815044,
+  "constellation": "Cep",
+  "proper_motion_applied": false,
+  "ref_epoch": 2016.0
+ },
+ "var_type": "EA",
+ "period_err": 5.6e-06,
+ "measured": {
+  "period": 2.6850189,
+  "t0_bjd_tdb": 2458968.55439,
+  "hjd_utc": 2458968.5535975923,
+  "band": "zg",
+  "levels": {
+   "zg": {
+    "n": 1167,
+    "n_in": 38,
+    "n_out": 716,
+    "z": 16.239723045084354,
+    "max_mag": 15.08283045,
+    "min_mag": 15.2037039,
+    "scatter": 0.03660910050000198,
+    "in_scatter": 0.05965174382999881
+   },
+   "zr": {
+    "n": 1356,
+    "n_in": 31,
+    "n_out": 751,
+    "z": 14.360275701098633,
+    "max_mag": 14.4568443,
+    "min_mag": 14.6204948,
+    "scatter": 0.050626786979998506,
+    "in_scatter": 0.05153176602000017
+   },
+   "zi": {
+    "n": 239,
+    "n_in": 4,
+    "n_out": 159,
+    "z": NaN,
+    "max_mag": NaN,
+    "min_mag": NaN
+   }
+  },
+  "max_mag": 15.08,
+  "min_mag": 15.2,
+  "in_eclipse_half_width_phase": 0.01340220271671177,
+  "duration": {
+   "ok": true,
+   "depth": 0.3182880064007535,
+   "t14_phase": 0.05360831318968966,
+   "t14_err": 0.0005383844888851878,
+   "ingress_fraction": 0.49997679104565096,
+   "half_depth_width_phase": 0.026805400787738378,
+   "n": 819
+  },
+  "duration_percent": 5,
+  "secondary": {
+   "phase": 0.5083333333333333,
+   "depth": 0.15684768845827057,
+   "detected": true
+  },
+  "min1_check": {
+   "checked": true,
+   "half_cycle_deeper_sigma": 0.24327590526088838,
+   "n_half_cycle": 24
+  }
+ },
+ "discoverer": "Josh Meads",
+ "notes": [
+  "astrometry from Gaia DR3 2236806735696193152 (TAP response in raw/)",
+  "no proper motion supplied: the position is the catalogue epoch, not J2000.0",
+  "ZTF: 2762 of 2762 rows kept (catflags == 0, finite errors)",
+  "supplied bjd_tdb agrees with the tool's conversion to a median 0.00 s"
+ ],
+ "inputs": {
+  "ztf": "/home/me/Documents/Projects/@joshmeads/tools/survey/state/evidence/item_287774/forecast/ztf_exact_all.csv",
+  "tess": [
+   "/home/me/Documents/Projects/@joshmeads/tools/survey/state/packages/item_287774/tess_s0015.csv:15",
+   "/home/me/Documents/Projects/@joshmeads/tools/survey/state/packages/item_287774/tess_s0024.csv:24"
+  ],
+  "tess_mag": null
+ },
+ "plots": [
+  "vsx_phase_plot.png",
+  "vsx_lightcurve.png"
+ ]
+}

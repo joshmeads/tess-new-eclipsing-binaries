@@ -1,0 +1,87 @@
+{
+ "utc": "2026-11-12T16:36:05+00:00",
+ "label": "Gaia DR3 2043493663617830656",
+ "primary_name": "2MASS J19130534+3351426",
+ "primary_name_basis": "Gaia DR3 best-neighbour 2MASS designation (VSX prefers an astrometric-catalogue name)",
+ "other_names": [
+  "Gaia DR3 2043493663617830656"
+ ],
+ "position": {
+  "sexagesimal": "19 13 05.335 +33 51 42.58",
+  "ra_deg": 288.2722304,
+  "dec_deg": 33.861827,
+  "constellation": "Lyr",
+  "proper_motion_applied": true,
+  "ref_epoch": 2016.0
+ },
+ "var_type": "EA",
+ "period_err": 7.3e-06,
+ "measured": {
+  "period": 5.2769025,
+  "t0_bjd_tdb": 2459435.16307,
+  "hjd_utc": 2459435.162293655,
+  "band": "zr",
+  "levels": {
+   "zg": {
+    "n": 125,
+    "n_in": 2,
+    "n_out": 74,
+    "z": NaN,
+    "max_mag": NaN,
+    "min_mag": NaN
+   },
+   "zr": {
+    "n": 360,
+    "n_in": 6,
+    "n_out": 179,
+    "z": 29.04965306395697,
+    "max_mag": 13.9472761,
+    "min_mag": 14.16750095,
+    "scatter": 0.01481651135999941,
+    "in_scatter": 0.010675090649999205
+   }
+  },
+  "max_mag": 13.95,
+  "min_mag": 14.17,
+  "in_eclipse_half_width_phase": 0.008848018594939484,
+  "duration": {
+   "ok": true,
+   "depth": 0.1784991874906698,
+   "t14_phase": 0.03410656752424421,
+   "t14_err": 0.00021574238458941684,
+   "ingress_fraction": 0.4057727771491558,
+   "half_depth_width_phase": 0.020267050900906428,
+   "n": 2586
+  },
+  "duration_percent": 3,
+  "secondary": {
+   "phase": 0.5083333333333333,
+   "depth": 0.10642835871668943,
+   "detected": true
+  },
+  "min1_check": {
+   "checked": false,
+   "reason": "cannot check Min I: too few points at phase 0.5 in ZTF r (0 in the window, 5 needed), so whether this epoch is on the deeper eclipse is not known",
+   "allowed_by": "--allow-unchecked-min1"
+  }
+ },
+ "discoverer": "Josh Meads",
+ "notes": [
+  "astrometry from Gaia DR3 2043493663617830656 (TAP response in raw/)",
+  "ZTF: 485 of 485 rows kept (catflags == 0, finite errors)",
+  "supplied bjd_tdb agrees with the tool's conversion to a median 0.00 s",
+  "MIN I NOT CHECKED (--allow-unchecked-min1): cannot check Min I: too few points at phase 0.5 in ZTF r (0 in the window, 5 needed), so whether this epoch is on the deeper eclipse is not known. Confirm from the plots that the epoch is on the deeper eclipse before submitting"
+ ],
+ "inputs": {
+  "ztf": "tools/survey/state/evidence/item_171919/forecast/ztf_exact_all.csv",
+  "tess": [
+   "tools/survey/state/packages/item_171919/tess_s0040.csv:40",
+   "tools/survey/state/packages/item_171919/tess_s0041.csv:41"
+  ],
+  "tess_mag": null
+ },
+ "plots": [
+  "vsx_phase_plot.png",
+  "vsx_lightcurve.png"
+ ]
+}

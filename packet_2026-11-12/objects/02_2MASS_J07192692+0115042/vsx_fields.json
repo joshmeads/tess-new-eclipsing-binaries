@@ -1,0 +1,101 @@
+{
+ "utc": "2026-11-10T22:28:18+00:00",
+ "label": "Gaia DR3 3111660203445168256",
+ "primary_name": "2MASS J07192692+0115042",
+ "primary_name_basis": "supplied",
+ "other_names": [
+  "TIC 430419081",
+  "Gaia DR3 3111660203445168256"
+ ],
+ "position": {
+  "sexagesimal": "07 19 26.939 +01 15 04.19",
+  "ra_deg": 109.8622448,
+  "dec_deg": 1.251163,
+  "constellation": "CMi",
+  "proper_motion_applied": true,
+  "ref_epoch": 2016.0
+ },
+ "var_type": "EA",
+ "period_err": 2.8e-06,
+ "measured": {
+  "period": 2.010196,
+  "t0_bjd_tdb": 2458502.80937,
+  "hjd_utc": 2458502.808529815,
+  "band": "zr",
+  "levels": {
+   "zg": {
+    "n": 353,
+    "n_in": 19,
+    "n_out": 194,
+    "z": 18.695995036124305,
+    "max_mag": 15.6890616,
+    "min_mag": 15.7426653,
+    "scatter": 0.009971671079999841
+   },
+   "zr": {
+    "n": 683,
+    "n_in": 45,
+    "n_out": 355,
+    "z": 23.275402205343113,
+    "max_mag": 15.4525995,
+    "min_mag": 15.5015478,
+    "scatter": 0.01125619571999925
+   }
+  },
+  "max_mag": 15.45,
+  "min_mag": 15.5,
+  "in_eclipse_half_width_phase": 0.02074625688821155,
+  "duration": {
+   "ok": true,
+   "depth": 0.0586646442874278,
+   "t14_phase": 0.07981775320294897,
+   "t14_err": 0.008776229419751307,
+   "ingress_fraction": 0.4007966829809169,
+   "half_depth_width_phase": 0.04782706247621757,
+   "n": 412
+  },
+  "duration_percent": 8,
+  "secondary": {
+   "phase": 0.44166666666666665,
+   "depth": 0.05488794679050979,
+   "detected": true
+  }
+ },
+ "discoverer": "Josh Meads",
+ "notes": [
+  "ZTF: 1036 of 1036 rows kept (catflags == 0, finite errors)",
+  "supplied bjd_tdb agrees with the tool's conversion to a median 0.00 s"
+ ],
+ "inputs": {
+  "ztf": "/home/me/Documents/Projects/@joshmeads/tools/survey/state/evidence/item_2335/forecast/ztf_exact_all.csv",
+  "tess": [
+   "/home/me/Documents/Projects/@joshmeads/tools/survey/state/packages/item_2335/tess_s0007.csv:7"
+  ],
+  "tess_mag": null
+ },
+ "plots": [
+  "vsx_phase_plot.png",
+  "vsx_lightcurve.png"
+ ],
+ "amendments": [
+  {
+   "at_utc": "2026-11-10T22:47:37+00:00",
+   "basis": "the independent blind verification new-variable-star/verify_round3/REPORT.md (Opus, round 3, 2026-11-10): SURVIVES WITH CAVEATS, novelty CLEAN",
+   "before": {
+    "other_names": [
+     "TIC 430419081",
+     "Gaia DR3 3111660203445168256"
+    ],
+    "period_err": 2.8e-06
+   },
+   "corrections": [
+    "Eclipse duration D: 7 (% of P). Sectors 33 and 87 give 6.9 and 7.4; the table's 8 is from sector 7 alone, whose 30-minute cadence widens the eclipse."
+   ],
+   "remarks": [
+    "Secondary minimum (Min II) of equal depth at phase 0.455: an eccentric orbit. A period of 4.0204 d is excluded.",
+    "A 0.17 d variable 26.6 arcsec away (ATO J109.8653+01.2578) contaminates the TESS photometry; the ZTF photometry is unaffected.",
+    "Gaia RUWE 3.59: a close companion within about 1 arcsec is likely, so the eclipse depths may be diluted."
+   ]
+  }
+ ]
+}

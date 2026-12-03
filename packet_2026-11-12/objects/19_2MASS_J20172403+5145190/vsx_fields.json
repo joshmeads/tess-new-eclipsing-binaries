@@ -1,0 +1,76 @@
+{
+ "utc": "2026-11-12T16:49:18+00:00",
+ "label": "Gaia DR3 2184270803109532160",
+ "primary_name": "2MASS J20172403+5145190",
+ "primary_name_basis": "Gaia DR3 best-neighbour 2MASS designation (VSX prefers an astrometric-catalogue name)",
+ "other_names": [
+  "Gaia DR3 2184270803109532160"
+ ],
+ "position": {
+  "sexagesimal": "20 17 24.045 +51 45 18.94",
+  "ra_deg": 304.3501875,
+  "dec_deg": 51.7552598,
+  "constellation": "Cyg",
+  "proper_motion_applied": true,
+  "ref_epoch": 2016.0
+ },
+ "var_type": "EA",
+ "period_err": 5e-06,
+ "measured": {
+  "period": 3.1789077,
+  "t0_bjd_tdb": 2459811.5752,
+  "hjd_utc": 2459811.5744176814,
+  "band": "zr",
+  "levels": {
+   "zg": {
+    "n": 770,
+    "n_in": 16,
+    "n_out": 465,
+    "z": 44.08900727674863,
+    "max_mag": 14.5281506,
+    "min_mag": 14.69814015,
+    "scatter": 0.012305431740001191,
+    "in_scatter": 0.009729859019999882
+   },
+   "zr": {
+    "n": 979,
+    "n_in": 17,
+    "n_out": 502,
+    "z": 59.140073048598595,
+    "max_mag": 14.016799899999999,
+    "min_mag": 14.179842,
+    "scatter": 0.009069583110001677,
+    "in_scatter": 0.007878388139998657
+   }
+  },
+  "max_mag": 14.02,
+  "min_mag": 14.18,
+  "in_eclipse_half_width_phase": 0.012,
+  "duration": {
+   "ok": false,
+   "reason": "no TESS data"
+  },
+  "duration_percent": null,
+  "secondary": {},
+  "min1_check": {
+   "checked": true,
+   "half_cycle_deeper_sigma": -24.262524567413692,
+   "n_half_cycle": 24
+  }
+ },
+ "discoverer": "Josh Meads",
+ "notes": [
+  "astrometry from Gaia DR3 2184270803109532160 (TAP response in raw/)",
+  "ZTF: 1749 of 1749 rows kept (catflags == 0, finite errors)",
+  "supplied bjd_tdb agrees with the tool's conversion to a median 0.00 s"
+ ],
+ "inputs": {
+  "ztf": "/home/me/Documents/Projects/@joshmeads/tools/survey/state/evidence/item_271391/forecast/ztf_exact_all.csv",
+  "tess": [],
+  "tess_mag": null
+ },
+ "plots": [
+  "vsx_phase_plot.png",
+  "vsx_lightcurve.png"
+ ]
+}

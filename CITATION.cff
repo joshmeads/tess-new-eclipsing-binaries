@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this catalogue, please cite it."
+title: "New eclipsing binaries from a TESS full-frame-image search: 42 objects"
+type: dataset
+authors:
+  - family-names: Meads
+    given-names: Josh
+version: "1.0.0"
+date-released: "2026-12-03"
+license: CC-BY-4.0
+keywords: [TESS, ZTF, eclipsing binaries, variable stars, VSX]
+abstract: >-
+  42 eclipsing and ellipsoidal binaries from a systematic search of TESS full-frame-image light curves,
+  confirmed with ZTF photometry, with VSX-style field values, plots and a pre-Gaia-DR4 catalogue check.
+  25 of them were hash-committed on 2026-11-12.

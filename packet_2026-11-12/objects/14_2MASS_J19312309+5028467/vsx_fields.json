@@ -1,0 +1,95 @@
+{
+ "utc": "2026-11-12T08:33:47+00:00",
+ "label": "Gaia DR3 2135914350434442240",
+ "primary_name": "2MASS J19312309+5028467",
+ "primary_name_basis": "Gaia DR3 best-neighbour 2MASS designation (VSX prefers an astrometric-catalogue name)",
+ "other_names": [
+  "Gaia DR3 2135914350434442240"
+ ],
+ "position": {
+  "sexagesimal": "19 31 23.083 +50 28 46.87",
+  "ra_deg": 292.8461786,
+  "dec_deg": 50.4796862,
+  "constellation": "Cyg",
+  "proper_motion_applied": true,
+  "ref_epoch": 2016.0
+ },
+ "var_type": "EA",
+ "period_err": 8e-06,
+ "measured": {
+  "period": 7.5884965,
+  "t0_bjd_tdb": 2459272.20443,
+  "hjd_utc": 2459272.2036461923,
+  "band": "zr",
+  "levels": {
+   "zg": {
+    "n": 744,
+    "n_in": 7,
+    "n_out": 447,
+    "z": 12.289605825933961,
+    "max_mag": 15.1587467,
+    "min_mag": 15.2453403,
+    "scatter": 0.014874481020000007,
+    "in_scatter": 0.008764834679999703
+   },
+   "zr": {
+    "n": 1066,
+    "n_in": 9,
+    "n_out": 665,
+    "z": 20.686867278060433,
+    "max_mag": 14.7332678,
+    "min_mag": 14.8416662,
+    "scatter": 0.01254279599999921,
+    "in_scatter": 0.02071533198000106
+   },
+   "zi": {
+    "n": 62,
+    "n_in": 0,
+    "n_out": 39,
+    "z": NaN,
+    "max_mag": NaN,
+    "min_mag": NaN
+   }
+  },
+  "max_mag": 14.73,
+  "min_mag": 14.84,
+  "in_eclipse_half_width_phase": 0.00629106092410124,
+  "duration": {
+   "ok": true,
+   "depth": 0.10900052229139032,
+   "t14_phase": 0.023971724276107723,
+   "t14_err": 0.0006318272853479208,
+   "ingress_fraction": 0.37563270307949803,
+   "half_depth_width_phase": 0.014967160688796955,
+   "n": 441
+  },
+  "duration_percent": 2,
+  "secondary": {
+   "phase": 0.49166666666666664,
+   "depth": 0.06997125000000004,
+   "detected": true
+  },
+  "min1_check": {
+   "checked": true,
+   "half_cycle_deeper_sigma": -4.016440028954763,
+   "n_half_cycle": 6
+  }
+ },
+ "discoverer": "Josh Meads",
+ "notes": [
+  "astrometry from Gaia DR3 2135914350434442240 (TAP response in raw/)",
+  "ZTF: 1872 of 1872 rows kept (catflags == 0, finite errors)",
+  "supplied bjd_tdb agrees with the tool's conversion to a median 0.00 s"
+ ],
+ "inputs": {
+  "ztf": "/home/me/Documents/Projects/@joshmeads/tools/survey/state/evidence/item_106708/forecast/ztf_exact_all.csv",
+  "tess": [
+   "/home/me/Documents/Projects/@joshmeads/tools/survey/state/packages/item_106708/tess_s0015.csv:15"
+  ],
+  "tess_mag": null
+ },
+ "plots": [
+  "vsx_phase_plot.png",
+  "vsx_lightcurve.png"
+ ]
+}

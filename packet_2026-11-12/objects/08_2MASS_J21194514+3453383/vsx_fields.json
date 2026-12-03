@@ -1,0 +1,88 @@
+{
+ "utc": "2026-11-12T06:34:38+00:00",
+ "label": "Gaia DR3 1855341900978304768",
+ "primary_name": "2MASS J21194514+3453383",
+ "primary_name_basis": "Gaia DR3 best-neighbour 2MASS designation (VSX prefers an astrometric-catalogue name)",
+ "other_names": [
+  "TIC 117394680",
+  "Gaia DR3 1855341900978304768"
+ ],
+ "position": {
+  "sexagesimal": "21 19 45.140 +34 53 38.21",
+  "ra_deg": 319.938082,
+  "dec_deg": 34.8939464,
+  "constellation": "Cyg",
+  "proper_motion_applied": true,
+  "ref_epoch": 2016.0
+ },
+ "var_type": "EW",
+ "period_err": 4e-07,
+ "measured": {
+  "period": 0.3272907,
+  "t0_bjd_tdb": 2458723.88276,
+  "hjd_utc": 2458723.8819804965,
+  "band": "zr",
+  "levels": {
+   "zg": {
+    "n": 694,
+    "n_in": 69,
+    "n_out": 419,
+    "z": 34.0868793139564,
+    "max_mag": 15.1705456,
+    "min_mag": 15.2569418,
+    "scatter": 0.016798747559998637,
+    "in_scatter": 0.01146969012000012
+   },
+   "zr": {
+    "n": 1200,
+    "n_in": 145,
+    "n_out": 691,
+    "z": 44.291615282091676,
+    "max_mag": 14.7197323,
+    "min_mag": 14.8094139,
+    "scatter": 0.019454084159999767,
+    "in_scatter": 0.012315216900002295
+   }
+  },
+  "max_mag": 14.72,
+  "min_mag": 14.81,
+  "in_eclipse_half_width_phase": 0.05,
+  "duration": {
+   "ok": true,
+   "depth": 0.10244058313318478,
+   "t14_phase": 0.3108216563332891,
+   "t14_err": 0.008555471124635056,
+   "ingress_fraction": 0.4483295135208537,
+   "half_depth_width_phase": 0.17147113435763964,
+   "n": 340
+  },
+  "duration_percent": 31,
+  "secondary": {
+   "phase": 0.5083333333333333,
+   "depth": 0.08876506446154031,
+   "detected": true
+  },
+  "min1_check": {
+   "checked": true,
+   "half_cycle_deeper_sigma": -2.1520581170478734,
+   "n_half_cycle": 103
+  }
+ },
+ "discoverer": "Josh Meads",
+ "notes": [
+  "astrometry from Gaia DR3 1855341900978304768 (TAP response in raw/)",
+  "ZTF: 1894 of 1894 rows kept (catflags == 0, finite errors)",
+  "supplied bjd_tdb agrees with the tool's conversion to a median 0.00 s"
+ ],
+ "inputs": {
+  "ztf": "/home/me/Documents/Projects/@joshmeads/tools/survey/state/evidence/item_81927/forecast/ztf_exact_all.csv",
+  "tess": [
+   "/home/me/Documents/Projects/@joshmeads/tools/survey/state/packages/item_81927/tess_s0015.csv:15"
+  ],
+  "tess_mag": null
+ },
+ "plots": [
+  "vsx_phase_plot.png",
+  "vsx_lightcurve.png"
+ ]
+}

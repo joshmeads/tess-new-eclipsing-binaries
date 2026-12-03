@@ -1,0 +1,7 @@
+Gaia DR3 2194070544084284032; RUWE 13.679906; DR3 scatter statistic sqrt(N_G) sigma_F/F = 0.043225834799436307. Observed TESS depths may be diluted; no deblending correction is applied. The TESS CCD-reference barycentric timing was corrected for the target position. ZTF exposure-start UTC times include half-exposure and the Palomar barycentric correction. The HJD value above is the explicit conversion from the supplied BJD_TDB epoch.
+
+Known neighbour: Gaia DR3 2194069822529780608 = VSX Gaia DR3 2194069822529780608, (no classifier class) / VSX ROT, separation 106.86423976920115 arcsec, catalogue period 0.8281309771285198 d. needs 4.09e+03% amplitude (>100%). 
+
+Smooth asymmetric double wave with unequal maxima. ELL is the proposed classification; a low-inclination EW binary remains possible. Leave D blank: a fitted trapezoid width is descriptive and does not establish eclipse contacts. RUWE 13.68 warrants an unresolved-companion disclosure. Difference/per-pixel images exclude all plausible Gaia neighbours within 2 arcmin; the bright source at 258 arcsec has an intrinsic event-deficit upper bound 0.0562%, below the target lower bound 1.516%. 
+
+Live VSX and all required core services answered in the retained dated report. The broad per-catalogue sweep and any disclosed unknown non-core queries are listed in dossier.md; unknown results are not negative results. The package has not been submitted. Observer code: [TO BE ASSIGNED].
